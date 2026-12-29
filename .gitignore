@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+.next-e2e/
+out/
+
+# Local environment files
+.env
+.env*.local
+
+# Testing & Coverage
+playwright-report/
+test-results/
+coverage/
+blob-report/
+
+# Logs & OS artifacts
+*.log
+*.tsbuildinfo
+npm-debug.log*
+.DS_Store

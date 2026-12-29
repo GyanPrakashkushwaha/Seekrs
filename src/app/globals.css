@@ -1,0 +1,156 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Warm Paper Studio (Light Mode) */
+:root {
+  --bg-canvas: #FAF8F5;
+  --bg-surface: #FFFFFF;
+  --bg-elevated: #F3F0EA;
+  --border-hairline: #E4E0D8;
+  --text-primary: #18181B;
+  --text-muted: #52525B;
+  --accent-primary: #4F46E5;
+  --accent-glow: #6366F1;
+  --signal-emerald: #059669;
+  --signal-rose: #E11D48;
+  --signal-amber: #D97706;
+  --signal-sky: #0284C7;
+
+  /* shadcn/ui semantic variables */
+  --radius: 0.5rem;
+  --background: var(--bg-canvas);
+  --foreground: var(--text-primary);
+  --card: var(--bg-surface);
+  --card-foreground: var(--text-primary);
+  --popover: var(--bg-surface);
+  --popover-foreground: var(--text-primary);
+  --primary: var(--accent-primary);
+  --primary-foreground: #FFFFFF;
+  --secondary: var(--bg-elevated);
+  --secondary-foreground: var(--text-primary);
+  --muted: var(--bg-elevated);
+  --muted-foreground: var(--text-muted);
+  --accent: var(--bg-elevated);
+  --accent-foreground: var(--text-primary);
+  --destructive: var(--signal-rose);
+  --destructive-foreground: #FFFFFF;
+  --border: var(--border-hairline);
+  --input: var(--border-hairline);
+  --ring: var(--accent-glow);
+}
+
+/* Obsidian Radar (Dark-First Cockpit) */
+.dark {
+  --bg-canvas: #09090B;
+  --bg-surface: #111216;
+  --bg-elevated: #181A20;
+  --border-hairline: #23262F;
+  --text-primary: #F4F4F5;
+  --text-muted: #A1A1AA;
+  --accent-primary: #6366F1;
+  --accent-glow: #818CF8;
+  --signal-emerald: #10B981;
+  --signal-rose: #F43F5E;
+  --signal-amber: #F59E0B;
+  --signal-sky: #0EA5E9;
+
+  --background: var(--bg-canvas);
+  --foreground: var(--text-primary);
+  --card: var(--bg-surface);
+  --card-foreground: var(--text-primary);
+  --popover: var(--bg-elevated);
+  --popover-foreground: var(--text-primary);
+  --primary: var(--accent-primary);
+  --primary-foreground: #FFFFFF;
+  --secondary: var(--bg-elevated);
+  --secondary-foreground: var(--text-primary);
+  --muted: var(--bg-elevated);
+  --muted-foreground: var(--text-muted);
+  --accent: var(--bg-elevated);
+  --accent-foreground: var(--text-primary);
+  --destructive: var(--signal-rose);
+  --destructive-foreground: #FFFFFF;
+  --border: var(--border-hairline);
+  --input: var(--border-hairline);
+  --ring: var(--accent-glow);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-elevated: var(--bg-elevated);
+  --color-hairline: var(--border-hairline);
+  --color-signal-emerald: var(--signal-emerald);
+  --color-signal-rose: var(--signal-rose);
+  --color-signal-amber: var(--signal-amber);
+  --color-signal-sky: var(--signal-sky);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+.font-telemetry {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Reduced-Motion-Safe Offer Celebration Confetti */
+@keyframes seekrs-confetti-fall {
+  0% {
+    opacity: 1;
+    transform: translate3d(0, -12px, 0) rotate(0deg) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--confetti-dx, 24px), 110px, 0) rotate(260deg) scale(0.75);
+  }
+}
+
+.seekrs-confetti-particle {
+  animation: seekrs-confetti-fall 1.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.seekrs-offer-glow {
+  box-shadow: 0 0 24px rgba(16, 185, 129, 0.25);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .seekrs-confetti-particle {
+    animation: none !important;
+    opacity: 0 !important;
+    display: none !important;
+  }
+}

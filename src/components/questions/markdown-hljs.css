@@ -1,0 +1,115 @@
+/* Highlight.js & Markdown Prose Tokens for Warm Paper Studio & Obsidian Radar */
+.seekrs-markdown {
+  line-height: 1.65;
+  word-break: break-word;
+}
+
+.seekrs-markdown pre {
+  overflow-x: auto;
+  border-radius: 0.5rem;
+  border: 1px solid var(--border-hairline);
+  background-color: var(--bg-elevated);
+  padding: 0.875rem 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  line-height: 1.55;
+}
+
+.seekrs-markdown :not(pre) > code {
+  border-radius: 0.25rem;
+  border: 1px solid var(--border-hairline);
+  background-color: var(--bg-elevated);
+  padding: 0.125rem 0.375rem;
+  font-family: var(--font-mono);
+  font-size: 0.8125em;
+}
+
+.seekrs-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.seekrs-markdown th,
+.seekrs-markdown td {
+  border: 1px solid var(--border-hairline);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+.seekrs-markdown th {
+  background-color: var(--bg-elevated);
+  font-weight: 600;
+}
+
+/* Warm Paper Studio (Light) highlight.js palette */
+.seekrs-markdown .hljs {
+  color: #18181b;
+}
+.seekrs-markdown .hljs-comment,
+.seekrs-markdown .hljs-quote {
+  color: #71717a;
+  font-style: italic;
+}
+.seekrs-markdown .hljs-keyword,
+.seekrs-markdown .hljs-selector-tag,
+.seekrs-markdown .hljs-subst {
+  color: #4f46e5;
+  font-weight: 600;
+}
+.seekrs-markdown .hljs-string,
+.seekrs-markdown .hljs-doctag,
+.seekrs-markdown .hljs-regexp {
+  color: #059669;
+}
+.seekrs-markdown .hljs-number,
+.seekrs-markdown .hljs-literal,
+.seekrs-markdown .hljs-variable,
+.seekrs-markdown .hljs-template-variable {
+  color: #d97706;
+}
+.seekrs-markdown .hljs-title,
+.seekrs-markdown .hljs-section,
+.seekrs-markdown .hljs-built_in,
+.seekrs-markdown .hljs-type {
+  color: #0284c7;
+}
+.seekrs-markdown .hljs-deletion {
+  color: #e11d48;
+}
+
+/* Obsidian Radar (Dark) highlight.js palette */
+.dark .seekrs-markdown .hljs {
+  color: #f4f4f5;
+}
+.dark .seekrs-markdown .hljs-comment,
+.dark .seekrs-markdown .hljs-quote {
+  color: #71717a;
+  font-style: italic;
+}
+.dark .seekrs-markdown .hljs-keyword,
+.dark .seekrs-markdown .hljs-selector-tag,
+.dark .seekrs-markdown .hljs-subst {
+  color: #818cf8;
+  font-weight: 600;
+}
+.dark .seekrs-markdown .hljs-string,
+.dark .seekrs-markdown .hljs-doctag,
+.dark .seekrs-markdown .hljs-regexp {
+  color: #34d399;
+}
+.dark .seekrs-markdown .hljs-number,
+.dark .seekrs-markdown .hljs-literal,
+.dark .seekrs-markdown .hljs-variable,
+.dark .seekrs-markdown .hljs-template-variable {
+  color: #fbbf24;
+}
+.dark .seekrs-markdown .hljs-title,
+.dark .seekrs-markdown .hljs-section,
+.dark .seekrs-markdown .hljs-built_in,
+.dark .seekrs-markdown .hljs-type {
+  color: #38bdf8;
+}
+.dark .seekrs-markdown .hljs-deletion {
+  color: #fb7185;
+}
